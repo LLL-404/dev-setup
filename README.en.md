@@ -213,10 +213,12 @@ src/
 > **Key event whitelist** — key events go through a whitelist; only safe system keys are allowed (no power, no reboot).
 >
 > **Length limit** — text input is capped at 500 characters.
+>
+> **Tools that write to local disk** — `adb_screenshot`, `adb_observe`, and `adb_pull` create directories or write files on the host, so their `readOnlyHint` is `false`; only `adb_shell` and `adb_termux_exec` carry `destructiveHint: true`.
 
 ## License
 
-MIT
+MIT — see [LICENSE](./LICENSE) for the full text.
 
 
 ---

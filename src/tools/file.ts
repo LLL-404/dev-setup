@@ -7,13 +7,14 @@ export function registerFileTools(server: McpServer, adb: AdbService) {
     "adb_pull",
     {
       title: "Pull File from Device",
-      description: `Copy a file from device to local computer.`,
+      description: `Copy a file from device to local computer. Writes the file to the local filesystem.`,
       inputSchema: z.object({
         remote_path: z.string().min(1).describe("Path on device (e.g., '/sdcard/Download/file.txt')"),
         local_dir: z.string().optional().describe("Local directory to save the file (default: current directory '.')"),
       }).strict(),
       annotations: {
-        readOnlyHint: true, destructiveHint: false, idempotentHint: false, openWorldHint: true,
+        // Not read-only: writes the pulled file onto the host filesystem.
+        readOnlyHint: false, destructiveHint: false, idempotentHint: false, openWorldHint: true,
       },
     },
     async (params) => {

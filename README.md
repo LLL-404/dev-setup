@@ -215,10 +215,12 @@ src/
 > **按键白名单** —— 按键事件走白名单机制，仅允许安全的系统按键（无电源键、重启等危险按键）。
 >
 > **长度限制** —— 文本输入限制 500 字符。
+>
+> **会写本地磁盘的工具** —— `adb_screenshot`、`adb_observe`、`adb_pull` 会在本机创建目录或写文件，因此其 `readOnlyHint` 标注为 `false`；只有 `adb_shell`、`adb_termux_exec` 带 `destructiveHint: true`。
 
 ## 许可证
 
-MIT
+MIT —— 全文见 [LICENSE](./LICENSE)。
 
 
 ---

@@ -45,12 +45,13 @@ export function registerUiTools(server: McpServer, adb: AdbService) {
     "adb_observe",
     {
       title: "Observe Screen (Screenshot + UI Tree)",
-      description: `Take screenshot (base64) + UI tree in one call. Recommended for "looking" at the screen.`,
+      description: `Take screenshot (base64) + UI tree in one call. Recommended for "looking" at the screen. Saves the PNG to the local screenshot directory.`,
       inputSchema: z.object({
         max_elements: z.number().int().min(1).max(200).default(60).describe("Maximum UI elements to return"),
       }).strict(),
       annotations: {
-        readOnlyHint: true, destructiveHint: false, idempotentHint: false, openWorldHint: true,
+        // Not read-only: creates SCREENSHOT_DIR and saves a PNG on the host.
+        readOnlyHint: false, destructiveHint: false, idempotentHint: false, openWorldHint: true,
       },
     },
     async (params) => {

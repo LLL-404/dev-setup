@@ -10,13 +10,14 @@ export function registerScreenTools(server: McpServer, adb: AdbService) {
     "adb_screenshot",
     {
       title: "Take Screenshot",
-      description: `Take screenshot, returns file path or base64.`,
+      description: `Take screenshot, returns file path or base64. Writes a PNG to the local screenshot directory.`,
       inputSchema: z.object({
         filename: z.string().optional().describe("Custom filename (without extension, default: timestamp)"),
         response_format: z.enum(["path", "base64"]).default("path").describe("Output format: path or base64"),
       }).strict(),
       annotations: {
-        readOnlyHint: true, destructiveHint: false, idempotentHint: false, openWorldHint: true,
+        // Not read-only: creates SCREENSHOT_DIR and saves a PNG on the host.
+        readOnlyHint: false, destructiveHint: false, idempotentHint: false, openWorldHint: true,
       },
     },
     async (params) => {
