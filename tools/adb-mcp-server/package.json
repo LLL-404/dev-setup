@@ -5,11 +5,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/LLL-404/adb-mcp-server.git"
+    "url": "git+https://github.com/LLL-404/dev-setup.git"
   },
-  "homepage": "https://github.com/LLL-404/adb-mcp-server#readme",
+  "homepage": "https://github.com/LLL-404/dev-setup/tree/main/tools/adb-mcp-server#readme",
   "bugs": {
-    "url": "https://github.com/LLL-404/adb-mcp-server/issues"
+    "url": "https://github.com/LLL-404/dev-setup/issues"
   },
   "keywords": [
     "mcp",

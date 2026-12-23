@@ -1,6 +1,6 @@
 # dev-setup
 
-按需选择、一条命令装好 Windows 开发环境的小仓库：**纯文本 profile 清单 + 一个 PowerShell 脚本**，用 `winget`（GUI/大型软件）和 `Scoop`（便携 CLI 工具）安装。`tools/` 下收录自研工具（`adb-mcp-server` 从原仓库连同 git 历史合并进来）。
+按需选择、一条命令装好 Windows 开发环境的小仓库：**纯文本 profile 清单 + 一个 PowerShell 脚本**，用 `winget`（GUI/大型软件）和 `Scoop`（便携 CLI 工具）安装。`tools/` 下收录自研工具（`adb-mcp-server`，保留完整提交历史）。
 
 ## 目录结构
 
@@ -16,7 +16,7 @@ dev-setup/
 │   ├── godot.txt        # Godot + Blender
 │   └── web.txt          # Node / Python
 ├── tools/
-│   └── adb-mcp-server/  # 自研 ADB MCP Server（原 LLL-404/adb-mcp-server，保留完整提交历史）
+│   └── adb-mcp-server/  # 自研 ADB MCP Server（保留完整提交历史）
 └── docs/
     └── RESEARCH.md      # 方案调研、选型依据与坑点（带来源）
 ```
