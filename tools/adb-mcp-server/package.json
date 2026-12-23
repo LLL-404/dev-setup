@@ -1,0 +1,42 @@
+{
+  "name": "adb-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for controlling Android devices via ADB",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LLL-404/adb-mcp-server.git"
+  },
+  "homepage": "https://github.com/LLL-404/adb-mcp-server#readme",
+  "bugs": {
+    "url": "https://github.com/LLL-404/adb-mcp-server/issues"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "adb",
+    "android",
+    "automation"
+  ],
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "clean": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\""
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
