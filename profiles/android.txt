@@ -1,0 +1,5 @@
+# Android: Studio/SDK, adb/fastboot platform-tools, scrcpy screen mirror, Node.js (adb-mcp-server)
+winget Google.AndroidStudio
+winget Google.PlatformTools
+winget Genymobile.scrcpy
+winget OpenJS.NodeJS.LTS

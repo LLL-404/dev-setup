@@ -1,0 +1,3 @@
+# Web / scripting runtimes
+winget OpenJS.NodeJS.LTS
+winget Python.Python.3.12

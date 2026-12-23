@@ -1,0 +1,8 @@
+# Embedded / bare-metal ARM: Arm GNU toolchain, Python (west), Rust, QEMU, OpenOCD
+winget Arm.GnuArmEmbeddedToolchain
+winget Python.Python.3.12
+winget Rustlang.Rustup
+winget SoftwareFreedomConservancy.QEMU
+winget CMake.CMake
+winget Ninja-build.Ninja
+scoop openocd

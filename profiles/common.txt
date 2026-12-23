@@ -1,0 +1,14 @@
+# Base tools for any Windows development machine
+winget Git.Git
+winget 7zip.7zip
+winget Microsoft.VisualStudioCode
+winget Microsoft.WindowsTerminal
+winget Microsoft.PowerShell
+winget Microsoft.PowerToys
+winget voidtools.Everything
+scoop ripgrep
+scoop fd
+scoop fzf
+scoop bat
+scoop jq
+scoop gh

@@ -1,0 +1,2 @@
+# Smartwatch firmware (nRF52 / Zephyr / bare-metal)
+include embedded

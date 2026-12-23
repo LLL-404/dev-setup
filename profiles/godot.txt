@@ -1,0 +1,3 @@
+# Godot + Blender asset toolchain
+winget GodotEngine.Godot
+winget BlenderFoundation.Blender

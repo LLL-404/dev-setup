@@ -1,0 +1,4 @@
+# C/C++ desktop toolchain (Clang/LLVM, CMake, Ninja)
+winget LLVM.LLVM
+winget CMake.CMake
+winget Ninja-build.Ninja
